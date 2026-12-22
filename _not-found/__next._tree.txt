@@ -1,4 +1,4 @@
-:HL["/hs-landing-v2/_next/static/chunks/3qniuxtbpu0i0.css","style"]
+:HL["/hs-landing-v2/_next/static/chunks/1tfl6tgzwt7ry.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"9nZKZGescutX5uzAxNZUZ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Jo3TPfPUqTuERhz47zZ1E","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
